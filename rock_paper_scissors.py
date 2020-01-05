@@ -39,3 +39,13 @@ else:
     
     computer_choice = random.randint(0, 2)
     print(f"Computer chose:\n{options[computer_choice]}")
+
+    # Simplified win logic
+    if player_choice == computer_choice:
+        print("It's a draw!")
+    elif (player_choice == 0 and computer_choice == 2) or \
+         (player_choice == 1 and computer_choice == 0) or \
+         (player_choice == 2 and computer_choice == 1):
+        print(f"Success! {names[player_choice]} beats {names[computer_choice]}. You win!")
+    else:
+        print(f"Oh no! {names[computer_choice]} beats {names[player_choice]}. You lose!")
