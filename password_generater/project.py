@@ -37,3 +37,14 @@ for char in range(no_of_numbers):
 # Select random letters
 for char in range(no_of_letters):
     password_list.append(random.choice(letters))
+
+# --- SHUFFLING & OUTPUT ---
+# Shuffle the list to randomize the order of characters
+random.shuffle(password_list)
+
+# Build the final string from the shuffled list
+password = ""
+for char in password_list:
+    password += char
+
+print(f"Your generated password is: {password}")
